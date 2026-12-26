@@ -1,2 +1,3 @@
 User-agent: *
 Disallow: /internal/
+Sitemap: https://joegitcpp.github.io/sitemap.xml
